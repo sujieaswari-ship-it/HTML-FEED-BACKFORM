@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title> Website Feedback</title>
+    <style>
+        body {
+            background-color: rgb(23, 9, 78);
+            font-family: Georgia, 'Times New Roman';
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: rgb(195, 193, 201);
+        }
+
+        .form container {
+            background-color: rgb(240, 227, 39);
+            width: 350px;
+            margin: 40px 0 auto;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(237, 210, 5, 0.1);
+        }
+
+        h2 {
+
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 25px;
+            color: rgb(29, 7, 116);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: none;
+            box-sizing: border-box;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            margin-bottom: 20px;
+            color: #09074c;
+        }
+
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 20px;
+            background-color: #1a1912;
+            color: #d3da10;
+            text-align: center;
+            display: block;
+            /* Change this */
+            margin: 20px auto;
+            /* This centers the button */
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #131003;
+        }
+
+
+        #form {
+            background-color: rgb(196, 174, 33);
+            width: 350px;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: none;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form container">
+        <div id="form">
+            <h2>Website Feedback</h2>
+            <form>
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Rate our website (1-10):</label>
+                <input type="range" min="1" max="10">
+
+                <label>Comments:</label>
+                <textarea rows="4" placeholder="Your feedback..."></textarea>
+
+                <input type="submit" value="Submit Feedback">
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

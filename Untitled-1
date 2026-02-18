@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> SUJIEASWARI </title>
+ <style>
+    body {
+        font-family: 'Times New Roman';
+        background-color:blue;
+
+    }
+    header {
+        background-color: darkblue;
+        color: white;
+        padding:15px;
+        text-align: center;
+
+    }
+    section{
+        padding:15px;
+        background-color:white;
+        margin:15px;
+
+    }
+    footer{
+        background-color: darkblue;
+        color: white;
+        padding:10px;
+        text-align: center;
+        }
+    </style>
+ </head> 
+ <body>
+    <!--page swection:heading-->
+<header>
+    <h1>welcome to suji website</h1>
+
+</header>
+ 
+<!--page section: adout-->
+<section>
+    <h2>about me </h2>
+    <p>I am a <b>Business Data science</b> student.</p>
+     <p>I am learning <i> html and sql</i>.</p>
+    </section>  
+
+
+ <!--lists--> 
+ <section>
+    <h2>my skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>SQL</li>
+        <li>POWER BI</li>
+    </ul>
+ 
+
+  <h3>My Daily Routine</h3>
+        <ol>
+            <li>study</li>
+        <li>practice</li>
+        <li> improve skills</li>
+    </ol>
+    </section>
+    <!--Image-->
+<section>
+    <h2>my Image</h2>
+    <img src="https://via.placeholder.com/150" width="150">
+</section>
+
+<!-- Link -->
+<section>
+    <h2>Visit My Favorite Website</h2>
+    <a href="https://www.google.com">Click Here to Visit Google</a>
+</section>
+
+<!-- Table -->
+<section>
+    <h2>Education Details</h2>
+    <table border="1">
+        <tr>
+            <th>Degree</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td>B.Com</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>M.Com</td>
+            <td>2025</td>
+        </tr>
+    </table>
+</section>
+
+<!-- Form -->
+<section>
+    <h2>Contact Me</h2>
+    <form>
+        Name:
+        <input type="text"><br><br>
+
+        Email:
+        <input type="email"><br><br>
+
+        Message:
+        <br>
+        <textarea rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Send">
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Suji Website</p>
+</footer>
+
+</body>
+</html>
